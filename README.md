@@ -15,7 +15,7 @@
 | :---: | :--- | :---: | :---: | :---: |
 | **ASS01** | Assignment 1: Introduction to Network Topology | PDF, MP4, PNG | 🟢 Completed | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS01/) |
 | **ASS02** | Assignment 2: Subnetting & Router Configuration | PDF, MP4, PNG | 🟢 Completed | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS02/) |
-| **ASS03** | Assignment 3: Switching & VLANs | - | ⚪ Not Started | - |
+| **ASS03** | Assignment 3: Builds a not-simple network | PDF, PNG, PKT | 🟢 Completed | - |
 
 ### 2. งานปฏิบัติการ (Laboratory)
 | รหัสแลป | หัวข้อปฏิบัติการ | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
